@@ -1,6 +1,7 @@
 TUTORIAL PARA IMPLEMENTAR E UTILIZAR O CACHE EM UMA APLICAÇÃO REST
 
 1 - Verificar se tem instalado Python e Flask em seu ambiente. 
+
 2 - Instalar o Flask-Caching e para isso, você precisa abrir o terminal e executar o seguinte comando: pip install Flask-Caching
 3 - Criar um arquivo chamado 'app.py' e dentro desse arquivo, escrever as seguintes linhas de código: 
 
@@ -18,7 +19,7 @@ def index():
 if __name__ == '__main__':
     app.run(debug=True)
 
-4 - Para testar a sua aplicação, dê o comando: python app.py \n
+4 - Para testar a sua aplicação, dê o comando: python app.py 
 
 5 - Após isso, abra seu navegador e escreva a URL que foi gerada. 
 6 - Irá aparecer a mensagem "Hello World" e se você ir atualizando a página, irá ver que o tempo de resposta continua rápido devido ao cache. 
