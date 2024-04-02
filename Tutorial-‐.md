@@ -18,7 +18,8 @@ def index():
 if __name__ == '__main__':
     app.run(debug=True)
 
-4 - Para testar a sua aplicação, dê o comando: python app.py
+4 - Para testar a sua aplicação, dê o comando: python app.py \n
+
 5 - Após isso, abra seu navegador e escreva a URL que foi gerada. 
 6 - Irá aparecer a mensagem "Hello World" e se você ir atualizando a página, irá ver que o tempo de resposta continua rápido devido ao cache. 
 
