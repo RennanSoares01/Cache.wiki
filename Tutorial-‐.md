@@ -23,6 +23,7 @@ if __name__ == '__main__':
 4 - Para testar a sua aplicação, dê o comando: python app.py 
 
 5 - Após isso, abra seu navegador e escreva a URL que foi gerada. 
+
 6 - Irá aparecer a mensagem "Hello World" e se você ir atualizando a página, irá ver que o tempo de resposta continua rápido devido ao cache. 
 
 Impactos do cache: O cache reduz o tempo de resposta do servidor, deixando melhor para o usuário.
