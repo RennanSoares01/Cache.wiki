@@ -27,5 +27,7 @@ if __name__ == '__main__':
 6 - Irá aparecer a mensagem "Hello World" e se você ir atualizando a página, irá ver que o tempo de resposta continua rápido devido ao cache. 
 
 Impactos do cache: O cache reduz o tempo de resposta do servidor, deixando melhor para o usuário.
+
 Limitações: Tem um problema que se o cache não for configurado corretamente, ele pode trazer respostas desatualizadas e também ele acaba consumindo mais memória.
+
 Benefícios: O cache melhora o desempenho da aplicação, ajudando a evitar que o servidor se sobrecarregue e aumenta a escalabilidade.
